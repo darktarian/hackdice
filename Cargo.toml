@@ -1,0 +1,9 @@
+[package]
+name = "hackdice"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "^1.0", features = ["derive"] }
+getrandom = {version = "0.3.3", features = ["wasm_js"]}
+rand = {version ="0.9.1"}
